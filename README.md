@@ -1,3 +1,4 @@
+MY INTERNID: CITS4700
 🛍️ Mall Customer Segmentation
 Unsupervised machine learning project that segments mall customers into distinct groups using K-Means Clustering, enabling targeted marketing strategies.
 📊 Dataset
